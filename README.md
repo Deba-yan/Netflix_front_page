@@ -1,5 +1,6 @@
 🎬 Netflix Front Page Clone
 ---
+
 📌 About the Project
 --
 This project is a Netflix front page clone created using HTML and CSS.
